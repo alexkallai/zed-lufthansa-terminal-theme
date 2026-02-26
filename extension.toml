@@ -1,0 +1,7 @@
+id = "lufthansa-terminal-theme"
+name = "Lufthansa Terminal Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Custom"]
+description = "Lufthansa Terminal v0.2"
+repository = "https://github.com/alexkallai/zed-lufthansa-terminal-theme"
