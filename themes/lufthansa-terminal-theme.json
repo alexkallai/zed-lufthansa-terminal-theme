@@ -48,8 +48,8 @@
                 "terminal.foreground": "#001D49",
                 "panel.background": "#FFECCCFF",
                 "panel.focused_border": "#FF9F00",
-                "scrollbar.thumb.background": "#D2D2D280",
-                "scrollbar.thumb.hover_background": "#91919180",
+                "scrollbar.thumb.background": "#FF9F0078",
+                "scrollbar.thumb.hover_background": "#FF9F00BA",
                 "scrollbar.track.background": "#E1E1E1",
                 "link_text.hover": "#FF9F00",
                 "syntax": {
@@ -582,8 +582,9 @@
                 "panel.overlay_hover": "#E1E1E1",
                 "pane.focused_border": "#FF9F00",
                 "editor.subheader.background": "#FFFFFF",
-                "minimap.thumb.background": "#D2D2D280",
-                "minimap.thumb.hover_background": "#91919180"
+                "minimap.thumb.background": "#FF9F0078",
+                "minimap.thumb.hover_background": "#FF9F00BA",
+                "editor.debugger_active_line.background": "#ff3b3b57"
             }
         }
     ],
